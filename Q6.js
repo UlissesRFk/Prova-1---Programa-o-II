@@ -1,4 +1,5 @@
 /*
+Ulisses Ribeiro Ferreira
 6. (2,5 pontos) No JavaScript moderno, existe o método “flat()”, que cria um novo
 array concatenando todos os elementos de subarrays aninhados dentro dele.
 Faça uma função em Javascript chamada "minhaFlat(arr)" que receba como
