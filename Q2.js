@@ -13,20 +13,28 @@ como deveria, conforme receba parâmetros válidos ou inválidos.
 let numeros = [10, 20, 30, 20, 50];
 
 function minhaIndexOf(arr, valor, inicio = 0) {
-for (let i = inicio; i < arr.length; i++) {
+
+    if (!Array.isArray(arr)) {
+        return -1;
+    }
+
+    if (typeof inicio !== "number") {
+        return -1;
+    }
+
+    for (let i = inicio; i < arr.length; i++) {
         if (arr[i] === valor) {
             return i;
         }
     }
 
-    const erro = "Algum parametro esta invalido"
-    return erro;
+    return -1;
 }
 
-console.log(minhaIndexOf(numeros, 20));      
-console.log(minhaIndexOf(numeros, 20, 2));   
-console.log(minhaIndexOf(numeros, 50));      
-   
-// erro
-console.log(minhaIndexOf(numeros, 100)); 
-console.log(minhaIndexOf("teste", 20));     
+console.log(minhaIndexOf(numeros, 20));
+console.log(minhaIndexOf(numeros, 20, 2));
+console.log(minhaIndexOf(numeros, 50));
+
+console.log(minhaIndexOf(numeros, 100));
+console.log(minhaIndexOf("teste", 20));
+console.log(minhaIndexOf(numeros, 20, "a"));  

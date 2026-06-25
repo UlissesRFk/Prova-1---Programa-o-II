@@ -27,7 +27,7 @@ function produtoEscalarVet(a, b) {
     }
     for (let i = 0; i < a.length; i++) {
         if (typeof a[i] !== "number" || isNaN(a[i]) || typeof b[i] !== "number" || isNaN(b[i])) {
-            return false;
+            return "Erro: os arrays devem conter apenas números.";
         }
     }
 
